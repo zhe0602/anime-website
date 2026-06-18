@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "title": "葬送的芙莉蓮",
+    "description": "奇幻冒險動畫",
+    "intro": "勇者死後，精靈重新理解人類情感的旅程。",
+    "video": "https://www.youtube.com/embed/2t9v9ZfFZ9A",
+    "image": "https://cdn.myanimelist.net/images/anime/1015/138006.jpg"
+  },
+  {
+    "id": 2,
+    "title": "我推的孩子",
+    "description": "偶像題材動畫",
+    "intro": "演藝圈背後的真相與復仇故事。",
+    "video": "https://www.youtube.com/embed/ta1Gx6Y5y0c",
+    "image": "https://cdn.myanimelist.net/images/anime/1812/134736.jpg"
+  }
+]
